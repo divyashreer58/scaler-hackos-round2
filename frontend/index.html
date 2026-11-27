@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sehat-Vaani | Healthcare Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sehat-Vaani</h1>
+        <p>Your Voice, Your Healthcare Access</p>
+    </header>
+
+    <main class="container">
+        <h2>Welcome to Sehat-Vaani</h2>
+        <p>Book your doctor appointment easily in your preferred language.</p>
+
+        <section class="language-section">
+            <h3>Choose Your Language</h3>
+
+            <button onclick="selectLanguage('English')">English</button>
+            <button onclick="selectLanguage('ಕನ್ನಡ')">ಕನ್ನಡ</button>
+            <button onclick="selectLanguage('हिन्दी')">हिन्दी</button>
+        </section>
+
+        <section class="voice-section">
+            <h3>Talk to Sehat-Vaani</h3>
+            <p id="language-message">Please select your language to continue.</p>
+
+            <button id="start-button" onclick="startAssistant()">
+                🎤 Start Speaking
+            </button>
+
+            <p id="voice-message"></p>
+        </section>
+    </main>
+
+<section class="booking-section">
+    <h3>Book Your Doctor Appointment</h3>
+
+    <form id="booking-form">
+
+        <label for="patient-name">Patient Name</label>
+        <input
+            type="text"
+            id="patient-name"
+            placeholder="Enter your full name"
+            required
+        >
+
+        <label for="patient-age">Age</label>
+        <input
+            type="number"
+            id="patient-age"
+            placeholder="Enter your age"
+            min="1"
+            max="120"
+            required
+        >
+
+        <label for="department">Select Department</label>
+        <select id="department" required>
+            <option value="">Choose Department</option>
+        </select>
+
+        <label for="hospital">Select Hospital</label>
+        <select id="hospital" required>
+            <option value="">Choose Hospital</option>
+        </select>
+
+        <label for="appointment-date">Appointment Date</label>
+        <input
+            type="date"
+            id="appointment-date"
+            required
+        >
+
+        <button type="submit">Confirm Appointment</button>
+
+    </form>
+
+    <p id="booking-message"></p>
+</section>
+
+
+    <footer>
+        <p>Sehat-Vaani | Healthcare Appointment Assistant</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

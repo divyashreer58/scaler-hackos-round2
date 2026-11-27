@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f7;
+    color: #243b40;
+}
+
+header {
+    background: #087f8c;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.container h2 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f3fafa;
+    border-radius: 10px;
+}
+
+section h3 {
+    margin-bottom: 18px;
+}
+
+button {
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 6px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #05636d;
+}
+
+#start-button {
+    margin-top: 15px;
+    padding: 15px 25px;
+    font-size: 17px;
+}
+
+#voice-message {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #60777a;
+}
+
+.booking-section {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f3fafa;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.booking-section h3 {
+    text-align: center;
+    color: #087f8c;
+    margin-bottom: 22px;
+}
+
+#booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#booking-form label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+#booking-form input,
+#booking-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbdada;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+#booking-form button {
+    margin-top: 15px;
+    padding: 14px;
+    font-weight: bold;
+}
+
+#booking-message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
